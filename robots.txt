@@ -1,0 +1,3 @@
+User-agent: *
+Disallow:
+Sitemap: https://cottonil11.group-alnaddy6.workers.dev/sitemap.xml
